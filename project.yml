@@ -1,0 +1,34 @@
+name: APIIntelligence
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "2.0.0"
+    CURRENT_PROJECT_VERSION: "2"
+targets:
+  APIIntelligence:
+    type: application
+    platform: iOS
+    sources:
+      - path: APIIntelligenceApp
+      - path: KaTeX
+        type: folder
+    info:
+      path: APIIntelligenceApp/Info.plist
+      properties:
+        CFBundleDisplayName: API Intelligence
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: Take a photo to send to your AI chat.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.apiintelligence
+        PRODUCT_NAME: APIIntelligence
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"

@@ -1,4 +1,4 @@
-# Bubble AI
+# API Intelligence
 
 A simple iOS chat client for AI providers. Add up to 20 API keys (OpenAI, Anthropic, or any OpenAI-compatible endpoint), pick the models you set up, and chat. Keys live in the iOS Keychain on the device only. Chats are saved locally.
 
@@ -7,7 +7,7 @@ A simple iOS chat client for AI providers. Add up to 20 API keys (OpenAI, Anthro
 1. Create a new GitHub repository and upload everything in this folder (keep the folder structure).
 2. Optional: change `com.example.openaiapp` in `project.yml` to your own bundle ID.
 3. Commit/push to `main`. The workflow **Build IPA** runs automatically (or run it from the Actions tab with "Run workflow").
-4. When it finishes, open the run and download the `BubbleAI-ipa` artifact. It contains `BubbleAI.ipa`.
+4. When it finishes, open the run and download the `APIIntelligence-ipa` artifact. It contains `APIIntelligence.ipa`.
 
 The IPA is unsigned. To install it on a device, sign it with a tool such as Sideloadly or AltStore, or sign it yourself in Xcode with your Apple ID or Developer account.
 
@@ -19,5 +19,5 @@ The IPA is unsigned. To install it on a device, sign it with a tool such as Side
 ## Project layout
 
 - `project.yml`: XcodeGen spec. The Xcode project is generated in CI.
-- `BubbleAIApp/`: Swift source and assets.
+- `APIIntelligenceApp/`: Swift source and assets.
 - `.github/workflows/build-ipa.yml`: builds and packages the IPA.
