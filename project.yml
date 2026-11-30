@@ -1,0 +1,31 @@
+name: BubbleAI
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  BubbleAI:
+    type: application
+    platform: iOS
+    sources:
+      - path: BubbleAIApp
+    info:
+      path: BubbleAIApp/Info.plist
+      properties:
+        CFBundleDisplayName: Bubble AI
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.bubbleai
+        PRODUCT_NAME: BubbleAI
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
